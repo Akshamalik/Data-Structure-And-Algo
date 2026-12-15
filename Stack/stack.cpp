@@ -9,7 +9,6 @@ class stack{
     {
         arr=new int(n);
         top=-1;
-
     }
     void push(int x)
     {

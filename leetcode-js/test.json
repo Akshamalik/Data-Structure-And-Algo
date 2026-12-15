@@ -1,0 +1,88 @@
+{
+  "@odata.type": "#microsoft.graph.bookingAppointment",
+  "selfServiceAppointmentId": "ada4d7f1-160f-44f5-8d7c-ac948c6fe84b",
+  "additionalInformation": "",
+  "isLocationOnline": true,
+  "customerName": "AkshaTest",
+  "customerEmailAddress": "aksha5u786@gmail.com",
+  "customerPhone": "7651917930",
+  "customerTimeZone": "",
+  "customerNotes": "",
+  "serviceId": "f09cf7c7-179c-49a1-9d7a-1a7611fe3c6b",
+  "serviceName": "Booking Confirmed: SFR Solicitors",
+  "duration": "PT30M",
+  "preBuffer": "PT0S",
+  "postBuffer": "PT0S",
+  "priceType": "notSet",
+  "price": 0,
+  "optOutOfCustomerEmail": false,
+  "staffMemberIds": ["7ab98311-e7fa-431a-9ad6-576220745a9d"],
+  "smsNotificationsEnabled": false,
+  "maximumAttendeesCount": 1,
+  "filledAttendeesCount": 1,
+  "isCustomerAllowedToManageBooking": true,
+  "appointmentLabel": "",
+  "startDateTime": {
+    "dateTime": "2026-10-16T10:30:00.0000000Z",
+    "timeZone": "UTC"
+  },
+  "endDateTime": {
+    "dateTime": "2026-10-16T11:00:00.0000000Z",
+    "timeZone": "UTC"
+  },
+  "serviceLocation": {
+    "displayName": "Microsoft Teams Meeting",
+    "locationEmailAddress": "",
+    "locationUri": "",
+    "locationType": "default",
+    "uniqueId": null,
+    "uniqueIdType": null,
+    "address": {
+      "street": "",
+      "city": "",
+      "state": "",
+      "countryOrRegion": "",
+      "postalCode": ""
+    },
+    "coordinates": {
+      "altitude": 0,
+      "latitude": 0,
+      "longitude": 0,
+      "accuracy": 0,
+      "altitudeAccuracy": 0
+    }
+  },
+  "customers": [
+    {
+      "@odata.type": "#microsoft.graph.bookingCustomerInformation",
+      "name": "AkshaTest",
+      "emailAddress": "aksha5u786@gmail.com",
+      "phone": "7651917930",
+      "timeZone": "",
+      "notes": "",
+      "location": {
+        "displayName": "",
+        "locationEmailAddress": "",
+        "locationUri": "",
+        "locationType": "default",
+        "uniqueId": null,
+        "uniqueIdType": null,
+        "address": {
+          "street": "",
+          "city": "",
+          "state": "",
+          "countryOrRegion": "",
+          "postalCode": ""
+        },
+        "coordinates": {
+          "altitude": 0,
+          "latitude": 0,
+          "longitude": 0,
+          "accuracy": 0,
+          "altitudeAccuracy": 0
+        }
+      },
+      "customQuestionAnswers": []
+    }
+  ]
+}

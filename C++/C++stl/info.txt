@@ -1,0 +1,3 @@
+container-inbuilt 
+vector is dynamic array,random access ,size btata hai kitne element hai aur capacity btata hai how much space is there
+when we clear the size becomes zero but capacity remains same iterator with begin()

@@ -1,0 +1,39 @@
+<?php
+
+$varOcg = true;
+$varPcb = 0;
+$varFiltersCg = 0;
+
+// Initialize cURL
+$ch = curl_init('https://coderbyte.com/api/challenges/json/age-counting');
+curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
+curl_setopt($ch, CURLOPT_HEADER, 0);
+
+// Execute request
+$response = curl_exec($ch);
+curl_close($ch);
+
+// Decode JSON response
+$data = json_decode($response, true);
+
+// Extract the data string
+$items = explode(',', $data['data']);
+
+// Loop through items and count ages >= 50
+foreach ($items as $item) {
+  $item = trim($item);
+
+  if (strpos($item, 'age=') !== false) {
+    $age = intval(str_replace('age=', '', $item));
+    if ($age >= 50) {
+      $varFiltersCg++;
+    }
+  }
+
+  $varPcb++;
+}
+
+// Output final count
+echo $varFiltersCg;
+
+?>
